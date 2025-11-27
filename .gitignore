@@ -1,0 +1,94 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Type checking / Linting / Testing
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =============================================================================
+# IDE / OS
+# =============================================================================
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================================================================
+# Artifacts
+# =============================================================================
+*.backup
+*.bak
+*.old
+*.tmp
+*.log
+node_modules/
+
+# =============================================================================
+# Secrets (NEVER commit)
+# =============================================================================
+.env
+.env.*
+*.secret
+credentials.json
+secrets/
+
+# =============================================================================
+# Project-specific
+# =============================================================================
+# Scratch is disposable prototyping space
+.claude/tmp/*
+!.claude/tmp/.gitkeep
+
+# Projects directory for user workspaces
+projects/
+
+# =============================================================================
+# Claude Code - Session State (ephemeral, per-session)
+# =============================================================================
+# JSON state files (transient)
+.claude/memory/*.json
+# Exception: synapses are accumulated knowledge
+!.claude/memory/__synapses.json
+
+# Logs and locks
+.claude/memory/*.jsonl
+.claude/memory/*.lock
+.claude/memory/*.txt
+
+# Generated dashboards (regenerated on demand)
+.claude/memory/upkeep_log.md
+.claude/memory/performance_dashboard.md
+
+# Session artifact directories
+.claude/memory/session_digests/
+.claude/memory/context_audit/
+.claude/memory/deliberations/
+
+# Settings snapshots
+.claude/settings.v1.json
+
+# Test artifacts
+.claude/tests/
